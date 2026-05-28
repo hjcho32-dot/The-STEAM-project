@@ -1,0 +1,183 @@
+hl {
+    font-family: sans-serif;
+    font-size: 50pt;
+}
+
+p {
+    text-align: left;
+}
+
+.MainPage {
+    display: flex;
+}
+
+.MainPage1_1 {
+    background-color: #293B5D;
+    font-size: 20px;
+    color: white;
+    padding-right: 100px;
+    padding-left: 100px;
+    margin-left: auto
+
+}
+
+.ReasonMain{
+font-size: 30px;
+}
+
+.PracticalApplication{
+font-size: 30px;
+}
+
+.MainPage1_2 {
+    background-color: #B3C6DE;
+    font-size: 20px;
+    padding-right: 100px;
+    padding-left: 100px;
+    margin-right: auto;
+}
+
+
+
+.name {
+    color:gray
+}
+
+.TeamPhoto {
+    margin-left: 500;
+    font-size: 30px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 40px;
+}
+
+.MailAddress {
+    font-size: 8px;
+    margin-left: 20px;
+    color:gray
+}
+
+
+.MethodPage1_1 {
+    background-color: #1e3a8a;
+    font-size: 20px;
+    color: white;
+    margin-top: 20px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    padding-left: 100px;
+
+}
+
+.MethodPage1_2 {
+    background-color: #1e3a8a;
+    font-size: 20px;
+    color: white;
+    margin-left: 30px;
+    margin-top: 20px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    padding-left: 100px;
+    padding-right: 150px
+}
+
+.Method {
+    font-size: 60px;
+    margin-right: 300px;
+    margin-top: 70px
+}
+
+.div1 {
+    display: flex;
+}
+
+.Result {
+    font-size: 60px;
+    margin-left: 200px;
+    margin-top: 200
+}
+
+.div2 {
+    display: flex;
+}
+
+.tex_day1
+{
+    font-size: 50px;
+}
+
+.Hypothesis {
+    font-size: 20px;
+    background-color: #1e3a8a;
+    margin-right: 600px
+}
+
+.Hypothesis1_1 {
+    font-size: 20px;
+    color: white;
+    margin-left: 40px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.Hypothesis1_2 {
+    font-size: 20px;
+    color: white;
+    margin-left: 40px;
+    background-color: #293B5D;
+    margin-right: 600px;
+    padding-left: 40px;
+    margin-left: 0px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+
+}
+
+.MenuBar_main {
+    list-style: none;
+    display: flex;
+    padding: 0;
+}
+
+
+.Menu_Home img:hover {
+    content: url("HomeHover.png");
+    transition: 0.3s
+}
+
+.Menu_Method img:hover {
+    content: url("MethodHover.png");
+    transition: 0.3s
+}
+
+.Menu_Photo img:hover {
+    content: url("PhotoHover.png");
+    transition: 0.3s
+}
+
+.Menu_Hypothesis img:hover {
+    content: url("HypothesisHover.png");
+    transition: 0.3s
+}
+
+.Menu_Information img:hover {
+    content: url("InformationHover.png");
+    transition: 0.3s
+}
+
+.text_day1{
+    font-size:60px;
+}
+
+.text_day4{
+    font-size:60px;
+}
+
+.result1{
+    font-size:60px
+}
